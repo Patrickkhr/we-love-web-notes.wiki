@@ -14,7 +14,7 @@ Hij heeft veel gebluft om zo klanten te krijgen.
 
 Responsive is ook erg belangrijk bij het design
 
-David Khoursnid op codepen voor animaties
+David Khourshid op codepen voor animaties
 
 Ben Evans op codepen voor tekeningen
 
