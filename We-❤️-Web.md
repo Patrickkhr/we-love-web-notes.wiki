@@ -7,3 +7,19 @@ Deed veel met ondernemen, freelancen en nu agency.
 Zijn werk bestond vooral uit strategy, concept, branding en design.
 
 Hij heeft veel gebluft om zo klanten te krijgen.
+
+## Aantekeningen Julia Miocene  (15-12-2023)
+
+1996 is css uitgekomen
+
+Responsive is ook erg belangrijk bij het design
+
+David Khoursnid op codepen voor animaties
+
+Ben Evans op codepen voor tekeningen
+
+Steve Gardner voor 3d
+
+Ana Tudor voor 3d
+
+Amit sheen voor 3d
