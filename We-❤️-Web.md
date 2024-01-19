@@ -8,6 +8,16 @@ Zijn werk bestond vooral uit strategy, concept, branding en design.
 
 Hij heeft veel gebluft om zo klanten te krijgen.
 
+## Aantekeningen Yolijn van der kolk (24-11-2023)
+
+Design system een styleguide je kan er componenten vinden.
+
+NL design system met de community componenten maken die verschillende labels/status hebben.
+
+CSS met bem methode handig voor de samenwerking en je hebt duidelijke namen.
+
+CSS Variables handig voor als andere mensen met je code verdergaan en maak het met de bem methode.
+
 ## Aantekeningen Julia Miocene  (15-12-2023)
 
 1996 is css uitgekomen
