@@ -35,3 +35,20 @@ Ana Tudor voor 3d
 Amit sheen voor 3d
 
 ## Aantekeningen Fenna de Wilde (19-01-2024)
+
+Creative front-end developer, werkt bij bakken&baeck.
+
+Tessa en bakken&baeck focussen zich vooral op toegankelijkheid.
+
+Voor toegankelijkheid gebruikt ze:
+Focus states 
+Aria attributes - labes/controls/expanded/live
+Carousels
+Models
+Kleur contrast
+Lettergrootte
+Lijnhoogte
+Alt-text bij afbeeldingen
+Semantische code
+
+Toegankelijk voor klanten gebruikt ze een cms met waardes die moeten ingevuld worden zoals een alt tag
