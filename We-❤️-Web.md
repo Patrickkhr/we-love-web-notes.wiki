@@ -83,7 +83,7 @@ Doordat ze bij een groot bedrijf ging werken opende er nieuwe deuren en kreeg ze
 
 Bramus werkt bij Google.
 
-Werkt veel met View transition API en Navigation API
+Werkt veel met View transition API en Navigation API.
 
 View Transitions werkt wel op chrome maar nog niet op firefox en Safari.
 
