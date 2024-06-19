@@ -53,7 +53,7 @@ Semantische code
 
 Toegankelijk voor klanten gebruikt ze een cms met waardes die moeten ingevuld worden zoals een alt tag
 
-## Aantekeningen We <3 Web van Gwen Bogaert (26-4-2024)
+## Aantekeningen Gwen Bogaert (26-4-2024)
 
 Werkt nu bij Antinomy Studio.
 
@@ -67,7 +67,7 @@ Voor animaties gebruikt ze GSAP, Motion One.
 
 Haar case studies, Chainzoku, 404, Pearl, IAAH.
 
-## Aantekeningen We <3 Web van Sanne Swagerman (24-5-2024)
+## Aantekeningen Sanne Swagerman (24-5-2024)
 
 Heeft CMD aan de Hva gestudeerd en daarna een master gedaan.
 
@@ -97,5 +97,18 @@ Een lijst die van positie veranderen terwijl je filtert.
 
 ![image](https://github.com/Patrickkhr/we-love-web-notes/assets/143999685/b5752941-5dee-476b-88aa-7735c5150b91)
 
+## Aantekeningen Jad Joubran (14-6-2024)
+
+Heeft aan een javascript cursus gewerkt.
+
+Betaal niet voor ads, helemaal niet als je iets voor developers maakt.
+
+Probeer niet teveel te pushen dat werkt niet.
+
+Probeer op iets kleins te focussen en dat heel goed uit te werken ipv het heel groot aan te pakken.
+
+Probeer niet te snel geld te verdienen en let op met kortingen geven bv met black-friday.
+
+Imposter syndroom, dat betekent dat je veel aan jezelf twijfelt en denkt dat je het niet kan.
 
 
